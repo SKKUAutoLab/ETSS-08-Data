@@ -47,7 +47,7 @@ To execute the Python source code for processing the dataset, install the requir
 | Precision | 1955 | American Documentation | Machine literature searching VIII. Operational criteria for designing information retrieval systems | [paper](https://doi.org/10.1002/asi.5090060209) | TP / (TP + FP) |
 | Recall | 1955 | American Documentation | Machine literature searching VIII. Operational criteria for designing information retrieval systems | [paper](https://doi.org/10.1002/asi.5090060209) | TP / (TP + FN) |
 | mAP50 | 2010 | VOC2010 | The PASCAL Visual Object Classes (VOC) Challenge | [paper](https://doi.org/10.1007/s11263-009-0275-4) | Mean AP across classes at IoU = 0.50 |
-
+| mAP50-95 | 2016 | NIPS | R-FCN: Object Detection via Region-based Fully Convolutional Networks | [paper](https://papers.nips.cc/paper_files/paper/2016/file/577ef1154f3240ad5b9b413aa7346a1e-Paper.pdf) | Mean AP over IoU = 0.50:0.95 |
 
 
 
