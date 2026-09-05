@@ -46,6 +46,7 @@ To execute the Python source code for processing the dataset, install the requir
 | :---:     | :---: | :---  | :---  | :---: | :--- |
 | Precision | 1955 | American Documentation | Machine literature searching VIII. Operational criteria for designing information retrieval systems | [paper](https://doi.org/10.1002/asi.5090060209) | TP / (TP + FP) |
 | Recall | 1955 | American Documentation | Machine literature searching VIII. Operational criteria for designing information retrieval systems | [paper](https://doi.org/10.1002/asi.5090060209) | TP / (TP + FN) |
+| mAP50 | 2010 | VOC2010 | The PASCAL Visual Object Classes (VOC) Challenge | [paper](https://doi.org/10.1007/s11263-009-0275-4) | Mean AP across classes at IoU = 0.50 |
 
 
 
