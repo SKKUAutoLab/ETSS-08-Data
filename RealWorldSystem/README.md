@@ -39,6 +39,7 @@ To execute the Python source code for processing the dataset, install the requir
 | 2025  |  arXiV  | YOLO26: Key Architectural Enhancements and Performance Benchmarking for Real-Time Object Detection | [paper](https://arxiv.org/abs/2509.25164) | YOLO26 |
 
 
+
 <!-- MARK: Metrics -->
 
 ## 📐 Metrics
