@@ -134,8 +134,6 @@ dmypy.json
 /PythonAPI/examples/tss_out/
 
 # Some extensions
-*.jpg
-*.png
 *.avi
 *.mp3
 *.mp4
