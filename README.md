@@ -15,7 +15,7 @@
 
 2. Real-world traffic surveillance systems
 
-![](attachments/Figure_All_Scenes.jpg)
+![tsbow](attachments/Figure_All_Scenes.jpg)
 
 
 <!-- MARK: CARLA -->
